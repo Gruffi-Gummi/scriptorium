@@ -1,0 +1,13 @@
+{
+  "name": "rk-plugins",
+  "owner": {
+    "name": "Robert Kramer"
+  },
+  "plugins": [
+    {
+      "name": "schreibwerk",
+      "source": "./",
+      "description": "Text-Framework + Self-Check-Review als wiederverwendbares Schreibpaket für alle Projekte."
+    }
+  ]
+}

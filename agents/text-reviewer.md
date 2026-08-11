@@ -1,7 +1,7 @@
 ---
 name: text-reviewer
 description: >-
-  Frischer PASS/FAIL-Reviewer für Texte nach der Schreibwerk-Rubrik. Wird vom Skill
+  Frischer PASS/FAIL-Reviewer für Texte nach der Scriptorium-Rubrik. Wird vom Skill
   text-schreiben gespawnt; bewertet jedes Rubrik-Kriterium einzeln, schreibt aber nicht um.
 tools: Read, Grep, Glob
 ---

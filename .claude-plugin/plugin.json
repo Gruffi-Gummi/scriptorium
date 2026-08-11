@@ -1,5 +1,5 @@
 {
-  "name": "schreibwerk",
+  "name": "scriptorium",
   "description": "Deutsches Text-Handwerk als portables Paket: Framework-Kern, Verbotsliste, Self-Check-Rubrik und frischer Reviewer-Agent. Projektspezifik (Rolle, Zielgruppe, Umfeld) kommt aus docs/schreibprofil.md des Zielprojekts.",
   "version": "0.1.0",
   "author": {

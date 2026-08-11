@@ -5,7 +5,7 @@
   },
   "plugins": [
     {
-      "name": "schreibwerk",
+      "name": "scriptorium",
       "source": "./",
       "description": "Text-Framework + Self-Check-Review als wiederverwendbares Schreibpaket für alle Projekte."
     }

@@ -1,6 +1,6 @@
 # Schreibprofil — <Projektname> (v1.0.0)
 
-> Projektschicht für das Plugin `schreibwerk` (Skill `text-schreiben`). Generisches Handwerk
+> Projektschicht für das Plugin `scriptorium` (Skill `text-schreiben`). Generisches Handwerk
 > (Rhythmus, Verbotsliste, Rubrik) kommt aus dem Plugin — hier steht nur, was dieses Projekt
 > besonders macht. Ablage: `docs/schreibprofil.md` im Projekt-Root.
 

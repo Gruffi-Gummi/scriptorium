@@ -1,14 +1,14 @@
 ---
 name: text-schreiben
 description: >-
-  Schreibt und überarbeitet deutsche Content-Texte nach dem Schreibwerk-Prozess: Entwurf nach
+  Schreibt und überarbeitet deutsche Content-Texte nach dem Scriptorium-Prozess: Entwurf nach
   Framework-Kern + projekteigenem Schreibprofil (docs/schreibprofil.md), danach PASS/FAIL-Review
   durch einen frischen text-reviewer-Agenten. Nutze dies, wenn ein Ratgeber-, Landing-, Blog- oder
   sonstiger Content-Text geschrieben, umgeschrieben oder überarbeitet werden soll — Stichworte
   "Text schreiben", "Artikel schreiben", "Seite texten", "Text überarbeiten".
 ---
 
-# Text schreiben (Schreibwerk)
+# Text schreiben (Scriptorium)
 
 Alle Regel-Dateien liegen in diesem Skill-Verzeichnis: `framework-kern.md`, `verbotsliste.md`,
 `selfcheck-rubrik.md`, `profil-template.md`.

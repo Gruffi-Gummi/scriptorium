@@ -1,4 +1,4 @@
-# schreibwerk
+# scriptorium
 
 Deutsches Text-Handwerk als Claude-Code-Plugin — portabel über Projekte hinweg.
 
@@ -22,9 +22,18 @@ agents/
 
 ## Installation
 
+Von GitHub (empfohlen für alle außer dem Maintainer):
+
 ```bash
-claude plugin marketplace add ~/Documents/Dev-Projects/schreibwerk
-claude plugin install schreibwerk@rk-plugins
+claude plugin marketplace add Gruffi-Gummi/scriptorium
+claude plugin install scriptorium@rk-plugins
+```
+
+Aus dem lokalen Checkout (zum Entwickeln am Plugin selbst):
+
+```bash
+claude plugin marketplace add ~/Documents/Dev-Projects/scriptorium
+claude plugin install scriptorium@rk-plugins
 ```
 
 ## Projekt anbinden

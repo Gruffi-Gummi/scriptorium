@@ -1,4 +1,4 @@
-# Self-Check-Rubrik — v1.0.0
+# Self-Check-Rubrik — v1.1.0
 
 > Festes Qualitäts-Gate. Ein frischer Reviewer-Agent (nicht der Autor) bewertet den Text gegen
 > jedes Kriterium mit PASS/FAIL + kurzer Begründung; bei FAIL mit konkreter Fundstelle (Zitat).
@@ -9,7 +9,8 @@
 ## Kriterien (alle müssen PASS sein)
 
 1. **VERBOTSWÖRTER** — Kein Wort aus der Verbotsliste (Plugin) und keinem Profil-Zusatz enthalten.
-   Auch keine verbotene Eröffnung.
+   Auch keine verbotene Eröffnung und kein verbotenes Zeichen — insbesondere kein Geviertstrich
+   „—" im Text (auch nicht als „ — "-Einschub).
 
 2. **SATZRHYTHMUS** — Nicht mehr als zwei gleich lange Sätze hintereinander; keine Abschnitte, in
    denen alle Sätze gleich lang sind. Variierte Absatzlängen, kein Block-für-Block-Gleichgewicht.

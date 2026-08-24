@@ -1,4 +1,4 @@
-# Verbotsliste — v1.0.0
+# Verbotsliste — v1.1.0
 
 > Generische Sperrliste, gilt ohne Ausnahme. Projekte ergänzen eigene Verbote (Wörter,
 > Eröffnungen, Inhalte) in ihrem Schreibprofil — beide Listen gelten kumulativ.
@@ -8,6 +8,13 @@
 zudem · darüber hinaus · letztendlich · im Wesentlichen · schlussendlich · grundsätzlich ·
 vielfältig · umfassend · ganzheitlich · nahtlos · maßgeschneidert · bahnbrechend · revolutionär ·
 einzigartig · nichtsdestotrotz · selbstverständlich · gleichermaßen · entsprechend · diesbezüglich
+
+## Verbotene Zeichen
+
+- Der Geviertstrich „—" ist im Text zwingend verboten — in jeder Verwendung, insbesondere als
+  eingeschobener Gedankenstrich mit Leerzeichen („ — "). Stattdessen: Satz umbauen, Komma,
+  Doppelpunkt oder Klammern; wo ein Gedankenstrich unvermeidbar ist, der deutsche
+  Halbgeviertstrich „–" mit Leerzeichen.
 
 ## Verbotene Eröffnungen
 

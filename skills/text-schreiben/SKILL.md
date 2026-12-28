@@ -4,7 +4,8 @@ description: >-
   Schreibt und überarbeitet deutsche Content-Texte nach dem Scriptorium-Prozess: Entwurf nach
   Framework-Kern + projekteigenem Schreibprofil (docs/schreibprofil.md), danach PASS/FAIL-Review
   durch einen frischen text-reviewer-Agenten. Nutze dies, wenn ein Ratgeber-, Landing-, Blog- oder
-  sonstiger Content-Text geschrieben, umgeschrieben oder überarbeitet werden soll — Stichworte
+  sonstiger Content-Text geschrieben, umgeschrieben oder überarbeitet werden soll, ebenso eine
+  Kundengeschichte, Referenz, ein Reel-Skript, Über-uns-Text oder Vortrag — Stichworte
   "Text schreiben", "Artikel schreiben", "Seite texten", "Text überarbeiten".
 ---
 
@@ -21,16 +22,19 @@ Alle Regel-Dateien liegen in diesem Skill-Verzeichnis: `framework-kern.md`, `ver
    Nutzer, dass Rolle/Umfeld fehlen.
 2. **Entwurf schreiben.** Regelbasis: `framework-kern.md` + `verbotsliste.md` + das Schreibprofil
    (Rolle, Zielgruppe, Umfeld, Zusatz-Verbote — gelten kumulativ). Bei Widerspruch gewinnt das
-   Profil bei Rolle/Ton/Umfeld, der Kern bei Sprache/Struktur/Rhythmus.
+   Profil bei Rolle/Ton/Umfeld, der Kern bei Sprache/Struktur/Rhythmus. Schaltet das Profil die
+   Erzählregel ein (Kern, „ERZÄHLENDE TEXTE“), bleibt die im Profil vorgegebene Gliederung erhalten.
 3. **Review durch frischen Agenten.** Spawne den Plugin-Agenten `text-reviewer` und übergib ihm
    ausschließlich: (a) den fertigen Entwurf, (b) den Inhalt von `selfcheck-rubrik.md`, (c) das
-   Schreibprofil. NICHT übergeben: Recherche-Notizen, frühere Fassungen, Entstehungskontext —
-   frische Augen sind der Zweck. Der Reviewer urteilt PASS/FAIL je Kriterium; er schreibt nicht um.
+   Schreibprofil, (d) bei eingeschalteter Erzählregel eine Belegliste: je Hindernis, Wendung und
+   behauptetem Zusammenhang eine Zeile mit Fundstelle oder Auszug, aus dem sich die Folge
+   nachvollziehbar ergibt. NICHT übergeben: Recherche-Notizen, frühere Fassungen,
+   Entstehungskontext — frische Augen sind der Zweck. Der Reviewer urteilt PASS/FAIL je Kriterium; er schreibt nicht um.
 4. **Befunde einarbeiten.** Jedes FAIL beheben (begründet, nicht mechanisch), dann erneut
    reviewen lassen. Maximal 2 Überarbeitungszyklen. Bleiben danach FAILs, den Text NICHT als
    fertig ausgeben, sondern die offenen Punkte transparent nennen.
-5. **Ausgabe.** Finaler Text plus einzeiliges Review-Ergebnis (z. B. „Review: 5/5 PASS,
-   1 Überarbeitungszyklus"). Keine Auflistung aller Änderungen.
+5. **Ausgabe.** Finaler Text plus einzeiliges Review-Ergebnis (z. B. „Review: alle zutreffenden
+   Kriterien PASS (5/5, E1 entfällt), 1 Überarbeitungszyklus"). Keine Auflistung aller Änderungen.
 
 ## Nicht verhandelbar
 

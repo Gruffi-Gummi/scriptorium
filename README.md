@@ -45,3 +45,5 @@ Ohne Profil schreibt das Skill nur neutral und weist darauf hin.
 
 `verbotsliste.md` und `selfcheck-rubrik.md` tragen eigene Versionsnummern (Muster: v1.0.0),
 damit Review-Ergebnisse reproduzierbar bleiben. Änderungen am Kern = Version hochziehen + Commit.
+Zusätzlich die Plugin-Version in `.claude-plugin/plugin.json` erhöhen, damit installierte Kopien
+die Änderung beim Aktualisieren übernehmen.

@@ -1,4 +1,4 @@
-# Framework-Kern — v1.0.0
+# Framework-Kern — v1.1.0
 
 > Generische Schreibregeln, projektunabhängig. Rolle, Zielgruppe und Umfeld kommen aus dem
 > Schreibprofil des Projekts (`docs/schreibprofil.md`) und gelten zusätzlich zu allem hier.
@@ -26,7 +26,8 @@ echten Problem — nicht abstrakt, nicht allgemein.
   verbreitete Annahme korrigiert.
 - Jeder Abschnitt muss für sich stehen und zitierfähig sein: ein präziser Satz schlägt drei vage.
 - Wenn sinnvoll: Faustregeln, typische Fehler, Checklisten, Vergleichstabellen, Entscheidungshilfen.
-- Mindestens eine Aussage soll aus direkter Erfahrung stammen oder so formuliert sein.
+- Liegt eine belegte eigene Erfahrung vor, greife mindestens eine davon auf. Erfinde keine
+  Erfahrung und täusche keine vor.
 
 E-E-A-T — Vertrauen durch Substanz:
 - Zeige Kompetenz durch Spezifität, nicht durch Adjektive.
@@ -38,6 +39,32 @@ AEO — Zitierfähigkeit für KI-Systeme und Featured Snippets:
 - Klare Zwischenüberschriften mit Frage- oder Nutzwertcharakter.
 - Strukturiere mit Aufzählungen, Tabellen oder Schritt-für-Schritt-Blöcken nur dann, wenn es das
   Verständnis verbessert — nicht als Füllform.
+
+## ERZÄHLENDE TEXTE
+
+Dieser Abschnitt gilt nur, wenn das Schreibprofil die Erzählregel ausdrücklich für bestimmte
+Textarten oder Textteile einschaltet. Sonst entfällt er. Für Sachtexte, Anleitungen, FAQ und
+Direktantworten gilt er nie. Die im Profil vorgegebene Gliederung bleibt erhalten.
+
+Verbinde die Handlungsschritte einer Geschichte mit „aber“ oder „deswegen“, nicht mit „und dann“.
+
+- **Aber:** Ein Hindernis tritt auf oder etwas kommt anders als erwartet.
+- **Deswegen:** Aus dem vorigen Schritt ergibt sich der nächste.
+
+Die Wörter selbst müssen nicht im Text stehen. Der Zusammenhang muss erkennbar sein.
+
+Prüfe jeden Übergang zwischen Handlungsschritten: Warum geht es so weiter? Lautet die einzige
+Antwort „das kam als Nächstes“, fehlt der Zusammenhang.
+
+Jedes Hindernis und jede Wendung sind wirklich passiert und im Auftrag oder im Projekt belegt.
+Behaupte keinen Zusammenhang, den Auftrag oder Projekt nicht hergeben. Erfinde nichts und spitze
+nichts zu.
+
+Eine Geschichte braucht keinen Rückschlag. Eine belegte Folge genügt. Fehlt beides, schreibe
+sachlich und melde die Lücke.
+
+Grundlage ist die Erzählregel von Trey Parker und Matt Stone (South Park, NYU 2011). Die
+Belegpflicht ist eine eigene Ergänzung.
 
 ## SPRACHE & RHYTHMUS
 

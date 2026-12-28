@@ -22,6 +22,12 @@ verankern sollen. Auch: Was gilt als „Pauschalaussage außerhalb des Umfelds"?
 
 <Domänenspezifische Wörter, Eröffnungen oder Inhalte, die gesperrt sind. Leer lassen, wenn keine.>
 
+## Erzählende Texte (optional)
+
+<Nur ausfüllen, wenn die Erzählregel des Framework-Kerns („aber“ oder „deswegen“ statt „und dann“)
+gelten soll. Für welche Textarten oder Textteile ist sie eingeschaltet, für welche entfällt sie?
+Ohne diesen Abschnitt gilt die Regel im Projekt nicht; der Prüfer wertet E1 dann als ENTFÄLLT.>
+
 ## Verwandte Regelwerke
 
 <Verweise auf projektinterne Zusatz-Gates (z. B. Kampagnen-Tonalitätsprofile, rechtliche
